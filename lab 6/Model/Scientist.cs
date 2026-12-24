@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class Scientist
+    public class Scientist : Employee
     {
     }
 }
