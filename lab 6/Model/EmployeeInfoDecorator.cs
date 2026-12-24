@@ -6,16 +6,12 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class EmployeeInfoDecorator : EmployeeInfo
+    public abstract class EmployeeInfoDecorator : EmployeeInfo
     {
         protected EmployeeInfo EmployeeInfo { get; set; }
         public EmployeeInfoDecorator(EmployeeInfo employeeInfo)
         {
             EmployeeInfo = employeeInfo;
-        }
-        public override string GetInfo()
-        {
-            return "";
         }
     }
 }
