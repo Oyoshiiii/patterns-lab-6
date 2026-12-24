@@ -6,7 +6,20 @@ using System.Threading.Tasks;
 
 namespace Services
 {
-    public class GazpromBank
+    public class GazpromBank : IBankService
     {
+        //саммари надо
+        public string Name { get; set; }
+        private double _commissionPercentage;
+
+        public GazpromBank()
+        {
+            _commissionPercentage = 0.015;
+        }
+
+        public double CalculateSalary(double baseSalary)
+        {
+            return baseSalary * (1 - _commissionPercentage);
+        }
     }
 }
