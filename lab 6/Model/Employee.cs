@@ -33,6 +33,11 @@ namespace Model
             return info;
         }
 
+        public string GetBankService()
+        {
+            return BankService.Name;
+        }
+
         public double CalculateSalary()
         {
             return BankService.CalculateSalary(BaseSalary);
