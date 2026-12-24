@@ -14,6 +14,7 @@ namespace Services
 
         public GazpromBank()
         {
+            Name = "Газпром банк";
             _commissionPercentage = 0.015;
         }
 

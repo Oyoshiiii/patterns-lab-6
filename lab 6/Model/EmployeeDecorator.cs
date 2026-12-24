@@ -6,7 +6,17 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class EmployeeDecorator
+    public class EmployeeDecorator : IEmployee
     {
+        protected Employee Employee { get; set; }
+        public EmployeeDecorator(Employee employee)
+        {
+            Employee = employee;
+        }
+
+        public string GetInfo()
+        {
+            return "Информации нет";
+        }
     }
 }

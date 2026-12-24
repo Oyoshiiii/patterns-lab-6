@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class Employee
+    public class Employee : IEmployee
     {
         public string Name { get; protected set; }
         public double BaseSalary { get; set; }

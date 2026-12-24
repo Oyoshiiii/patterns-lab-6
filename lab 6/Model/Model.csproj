@@ -45,6 +45,7 @@
     <Compile Include="Employee.cs" />
     <Compile Include="EmployeeDecorator.cs" />
     <Compile Include="Engineer.cs" />
+    <Compile Include="IEmployee.cs" />
     <Compile Include="IntermediateEnglishSertificate.cs" />
     <Compile Include="Manager.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
