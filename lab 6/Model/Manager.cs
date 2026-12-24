@@ -8,5 +8,10 @@ namespace Model
 {
     public class Manager : Employee
     {
+        public Manager(double baseSalary)
+        {
+            Name = "Крутой менеджер";
+            BaseSalary = baseSalary;
+        }
     }
 }

@@ -8,5 +8,10 @@ namespace Model
 {
     public class Engineer : Employee
     {
+        public Engineer(double baseSalary)
+        {
+            Name = "Инжир инженер";
+            BaseSalary = baseSalary;
+        }
     }
 }

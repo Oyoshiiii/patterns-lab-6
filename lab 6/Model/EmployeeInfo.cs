@@ -6,8 +6,8 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public interface IEmployee
+    public abstract class EmployeeInfo
     {
-        string GetInfo();
+        public abstract string GetInfo();
     }
 }

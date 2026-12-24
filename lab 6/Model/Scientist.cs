@@ -8,5 +8,13 @@ namespace Model
 {
     public class Scientist : Employee
     {
+        public Scientist(double baseSalary)
+        {
+            Name = "Гига умный типок ученый";
+            BaseSalary = baseSalary;
+        }
+
+        //для проверки
+        public void MakeExperiment() { }
     }
 }

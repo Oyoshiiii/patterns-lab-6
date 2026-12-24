@@ -6,23 +6,28 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class IntermediateEnglishSertificate : EmployeeDecorator
+    public class IntermediateEnglishSertificate : EmployeeInfoDecorator
     {
         public string ExaminationTitle { get; private set; }
         public int YearOfSertificate {  get; private set; }
 
-        public IntermediateEnglishSertificate(Employee employee, string examinationTitle, int yearOfSertificate) : base(employee)
+        public IntermediateEnglishSertificate(EmployeeInfo employeeInfo, string examinationTitle, int yearOfSertificate) : base(employeeInfo)
         {
             ExaminationTitle = examinationTitle;
             YearOfSertificate = yearOfSertificate;
         }
 
-        public new string GetInfo()
+        public override string GetInfo()
         {
             string intermediateEnglishSertificateInfo = $"\n\tЗнание английского на уровне Intermediate\n" +
                 $"Наименование сертификата: {ExaminationTitle}\nДата: {YearOfSertificate}\n";
 
-            return Employee.GetInfo() + intermediateEnglishSertificateInfo;
+            if (EmployeeInfo != null)
+            {
+                intermediateEnglishSertificateInfo += EmployeeInfo.GetInfo();
+            }
+
+            return intermediateEnglishSertificateInfo;
         }
     }
 }

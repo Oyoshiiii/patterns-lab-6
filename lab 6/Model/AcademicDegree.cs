@@ -6,25 +6,30 @@ using System.Threading.Tasks;
 
 namespace Model
 {
-    public class AcademicDegree : EmployeeDecorator
+    public class AcademicDegree : EmployeeInfoDecorator
     {
         public string DissertationTitle { get; private set; }
         public int Year { get; private set; }
         public string ScienceArea { get; private set; }
 
-        public AcademicDegree(Employee employee, string dissertationTitle, int year, string scienceArea) : base(employee)
+        public AcademicDegree(EmployeeInfo employeeInfo, string dissertationTitle, int year, string scienceArea) : base(employeeInfo)
         {
             DissertationTitle = dissertationTitle;
             Year = year;
             ScienceArea = scienceArea;
         }
 
-        public new string GetInfo()
+        public override string GetInfo()
         {
             string academicDegreeInfo = $"\n\tУченая степень\nОбласть наук: {ScienceArea}\n" +
                 $"Тема диссертационной работы: {DissertationTitle}\nГод защиты: {Year}\n";
 
-            return Employee.GetInfo() + academicDegreeInfo;
+            if(EmployeeInfo != null)
+            {
+                academicDegreeInfo += EmployeeInfo.GetInfo();
+            }
+
+            return academicDegreeInfo;
         } 
     }
 }
