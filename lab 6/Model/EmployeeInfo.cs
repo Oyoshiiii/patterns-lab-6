@@ -8,6 +8,10 @@ namespace Model
 {
     public abstract class EmployeeInfo
     {
+        /// <summary>
+        /// абстрактный метод получения информации рабочего
+        /// </summary>
+        /// <returns>строка с информацией рабочего</returns>
         public abstract string GetInfo();
     }
 }

@@ -8,15 +8,13 @@ namespace Services
 {
     public interface IBankService
     {
-        /// <summary>
-        /// Имя банка
-        /// </summary>
         string Name { get; set; }
+
         /// <summary>
-        /// 
+        /// метод подсчета зп с учетом комиссии банка
         /// </summary>
-        /// <param name="baseSalary"></param>
-        /// <returns></returns>
+        /// <param name="baseSalary">базовая зп</param>
+        /// <returns>итоговая зп</returns>
         double CalculateSalary(double baseSalary);
     }
 }

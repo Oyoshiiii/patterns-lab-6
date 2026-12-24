@@ -267,7 +267,7 @@ namespace lab_6
                                     }
                                 }
 
-                                logic.ChangeEmployeeAcademicDegree(empInd - 1, scienceArea, dissertationTitle, year);
+                                logic.ChangeAddEmployeeAcademicDegree(empInd - 1, scienceArea, dissertationTitle, year);
 
                                 Console.WriteLine("\n\t\tДанные сохранены");
                                 break;
@@ -298,7 +298,7 @@ namespace lab_6
                                     }
                                 }
 
-                                logic.ChangeEmployeeEnglishSertificate(empInd - 1, examinationTitle, year);
+                                logic.ChangeAddEmployeeEnglishSertificate(empInd - 1, examinationTitle, year);
 
                                 Console.WriteLine("\n\t\tДанные сохранены");
                                 break;
