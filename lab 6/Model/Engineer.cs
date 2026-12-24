@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Services;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,10 +9,9 @@ namespace Model
 {
     public class Engineer : Employee
     {
-        public Engineer(double baseSalary)
+        public Engineer(IBankService bankService, double baseSalary) : base(bankService, baseSalary)
         {
             Name = "Инжир инженер";
-            BaseSalary = baseSalary;
         }
     }
 }

@@ -10,14 +10,15 @@ namespace Model
     public class Employee
     {
         public string Name { get; protected set; }
-        public double BaseSalary { get; set; }
+        public double BaseSalary { get; protected set; }
         public IBankService BankService { get; set; }
         public EmployeeInfoDecorator EmployeeInfo { get; set; }
 
-        public Employee(double baseSalary = 67000)
+        public Employee(IBankService bankService, double baseSalary = 67000)
         {
             Name = "Дефолт работяга мощный";
             BaseSalary = baseSalary;
+            BankService = bankService;
         }
 
         public string GetInfo()

@@ -13,10 +13,10 @@ namespace Services
         /// </summary>
         string Name { get; set; }
         /// <summary>
-        /// Метод подсчета зарплаты
+        /// 
         /// </summary>
-        /// <param name="baseSalary">Сумма базовой зарплаты</param>
-        /// <returns>Итоговая посчитанная зарплата</returns>
+        /// <param name="baseSalary"></param>
+        /// <returns></returns>
         double CalculateSalary(double baseSalary);
     }
 }

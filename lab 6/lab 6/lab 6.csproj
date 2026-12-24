@@ -54,6 +54,10 @@
       <Project>{641cb269-a85e-4c47-bb77-c134d4687ae3}</Project>
       <Name>Model</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Services\Services.csproj">
+      <Project>{37ce3001-9f8f-4c49-8b40-3e32faff5b60}</Project>
+      <Name>Services</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

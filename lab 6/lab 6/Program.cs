@@ -1,4 +1,5 @@
 ﻿using Model;
+using Services;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +13,11 @@ namespace lab_6
         static void Main(string[] args)
         {
             //для проверки
-            Scientist scientist = new Scientist(100000);
+            Scientist scientist = new Scientist(new Sberbank(), 100000);
+
+            Console.WriteLine("====== зпшк =======");
+            Console.WriteLine(scientist.BankService.Name + " " + scientist.CalculateSalary());
+            Console.WriteLine("===================");
 
             scientist.MakeExperiment(); //ошибок при вызове нет
 
@@ -25,6 +30,12 @@ namespace lab_6
             scientist.EmployeeInfo = new IntermediateEnglishSertificate(scientist.EmployeeInfo, "IELTS", 2026);
 
             Console.WriteLine(scientist.GetInfo());
+
+            scientist.BankService = new GazpromBank();
+
+            Console.WriteLine("====== зпшк =======");
+            Console.WriteLine(scientist.BankService.Name + " " + scientist.CalculateSalary());
+            Console.WriteLine("===================");
 
             Console.ReadKey();
         }
